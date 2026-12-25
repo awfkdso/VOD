@@ -7,11 +7,17 @@
 
 ## 订阅合集
 https://raw.githubusercontent.com/fangkuia/XPTV/main/VOD/XPTV.json
+
 https://raw.githubusercontent.com/fangkuia/XPTV/main/CMS/XPTV.json
+
 https://raw.githubusercontent.com/cms-player/vod-source/main/source.json
+
 https://github.com/fangkuia/XPTV/blob/main/plug-in.json
 
-https://mirror.ghproxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/CMS/XPAV.json
+
+
+https://raw.githubusercontent.com/fangkuia/XPTV/main/CMS/XPAV.json
+
 https://raw.githubusercontent.com/fangkuia/XPTV/main/VOD/XPAV.json
 
 
